@@ -1,0 +1,17 @@
+{
+ "name": "semib_simmatchv2",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "test top-1 (36 classes)",
+ "value": 0.8889,
+ "chance": 0.8558,
+ "first10_loss": 0.87834,
+ "last10_loss": 0.1155,
+ "gpu_h": 0.04,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 14:47",
+ "notes": "SimMatchV2 (Zheng et al. 2023) reduced: FixMatch (0.95) node-node consistency + node-edge consistency (similarity distribution of the strong view to an EMA labelled embedding bank matches the weak view's, KL, T 0.1) + label propagation (pseudo label = 0.5 p_weak + 0.5 bank similarity-weighted labels); feature normalisation on the 128-d embeddings; 2671 labelled, 4000 steps; seed 777"
+}
